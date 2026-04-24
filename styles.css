@@ -1,0 +1,13 @@
+body {
+    background-color: #f0f2f5;
+}
+
+
+.box {
+    border-top: 5px solid #ff4107; 
+}
+
+.title {
+    font-size: 1.5rem;
+    color: #333;
+}
